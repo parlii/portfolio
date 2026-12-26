@@ -1,21 +1,17 @@
 module.exports = {
   siteMetadata: {
-    siteUrl: `https://divesh.dev/`,
+    siteUrl: `https://divesh.dev`,
     name: 'Divesh Rizal',
     title: `Divesh | Senior Software Engineer`,
+    description: `Senior Software Engineer focused on applied AI: agents, LLM gateways, MCP integrations and evals.`,
     github: `https://github.com/parlii`,
     linkedin: `https://www.linkedin.com/in/divesh-rizal`,
-    about: `Committed to writing clean, efficient code and mentoring fellow developers.`,
+    about: `Senior Software Engineer with 9+ years of experience shipping production systems, now focused on applied AI. Strong in systems design, AWS/GCP, Kubernetes and mentoring.`,
     projects: [
-      // {
-      //   name: 'Bitlens',
-      //   description:
-      //     'A vscode extension providing codelens, tree views, and tooling helpful for Bitly developers',
-      //   link: '/blog/bitlens',
-      // },
       {
         name: 'Nepali English Interpreter',
-        description: 'An AI based interpreter that translates between Nepali and English',
+        description:
+          'An AI based interpreter that translates between Nepali and English',
         link: 'https://interpreter-app-snowy.vercel.app/',
       },
       {
@@ -45,15 +41,22 @@ module.exports = {
       created: [
         {
           name: 'Thoughtful Engineer',
-          description: 'Reviews messages (PR comments, slack messages, etc) and provides feedback for better communication',
-          link: 'https://chatgpt.com/g/g-67ddbd40b1d48191ba9799d14b11520c-thoughtful-engineer',
+          description:
+            'Reviews messages (PR comments, slack messages, etc) and provides feedback for better communication',
+          link:
+            'https://chatgpt.com/g/g-67ddbd40b1d48191ba9799d14b11520c-thoughtful-engineer',
         },
       ],
     },
     experience: [
       {
+        name: 'Zoox',
+        description: 'Senior Software Engineer, July 2025 - Present',
+        link: 'https://zoox.com/',
+      },
+      {
         name: 'Bitly',
-        description: 'Senior Software Engineer, December 2021 - Present',
+        description: 'Senior Software Engineer, December 2021 - July 2025',
         link: 'https://www.bitly.com',
       },
       {
@@ -64,18 +67,24 @@ module.exports = {
     ],
     skills: [
       {
+        name: 'AI & LLM',
+        description:
+          'Pydantic AI, MCP, LiteLLM, AWS Bedrock, Anthropic API, RAG, Agent evals, Claude Code',
+      },
+      {
         name: 'Languages & Frameworks',
         description:
-          'Golang, Python, Javascript (ES6+), Typescript, NextJS, Node.js',
+          'Python, Go, TypeScript, JavaScript, FastAPI, React, Next.js',
       },
       {
-        name: 'Databases',
-        description: 'PostreSQL, MySQL, Google Bigtable, Redis',
-      },
-      {
-        name: 'Other Skills',
+        name: 'Cloud & Infrastructure',
         description:
-          'Docker, GCP, AWS, CI / CD, Microservice Architecture, Messaging infrastructure, API design, Agile / Scrum',
+          'AWS (EKS, Bedrock), GCP, Kubernetes, Helm, ArgoCD / Kargo, Docker, Vault, CI/CD',
+      },
+      {
+        name: 'Data & Observability',
+        description:
+          'Postgres, MySQL, BigTable, Redis, ClickHouse, DuckDB, Databricks, Grafana, Looker',
       },
     ],
   },
@@ -176,8 +185,8 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `devfolio`,
-        short_name: `devfolio`,
+        name: `Divesh Rizal`,
+        short_name: `Divesh`,
         start_url: `/`,
         background_color: `#663399`,
         theme_color: `#663399`, // This color appears on mobile

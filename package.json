@@ -1,20 +1,11 @@
 {
-  "name": "devfolio",
+  "name": "portfolio",
   "private": true,
-  "description": "A modern and production-ready personal portfolio + blog template built with GatsbyJs and TailwindCSS",
+  "description": "Personal portfolio and blog of Divesh Rizal (divesh.dev)",
   "version": "0.1.0",
   "author": "Divesh Rizal",
   "dependencies": {
-    "@babel/plugin-transform-class-properties": "^7.25.4",
-    "@babel/plugin-transform-nullish-coalescing-operator": "^7.24.7",
-    "@babel/plugin-transform-numeric-separator": "^7.24.7",
-    "@babel/plugin-transform-object-rest-spread": "^7.24.7",
-    "@babel/plugin-transform-optional-chaining": "^7.24.8",
-    "@sideway/address": "^5.0.0",
     "@vercel/analytics": "^1.3.1",
-    "axios": "^1.7.7",
-    "body-parser": "^1.20.3",
-    "core-js": "^3.38.1",
     "date-fns": "^3.6.0",
     "gatsby": "^5.13.7",
     "gatsby-plugin-feed": "^5.13.1",
@@ -29,10 +20,6 @@
     "gatsby-source-filesystem": "^5.13.1",
     "gatsby-transformer-remark": "^6.13.1",
     "gatsby-transformer-sharp": "^5.13.1",
-    "glob": "^11.0.0",
-    "joi": "^17.13.3",
-    "lodash.template": "^4.5.0",
-    "path-to-regexp": "^8.1.0",
     "postcss": "^8.4.45",
     "prismjs": "^1.22.0",
     "prop-types": "^15.7.2",
@@ -40,9 +27,7 @@
     "react-dom": "^18.2.0",
     "react-github-calendar": "^4.3.0",
     "react-helmet": "^6.1.0",
-    "react-tooltip": "^5.28.0",
-    "rimraf": "^6.0.1",
-    "webpack-dev-middleware": "^7.4.2"
+    "react-tooltip": "^5.28.0"
   },
   "devDependencies": {
     "prettier": "2.1.2",
@@ -56,20 +41,24 @@
     "build": "gatsby build",
     "dev": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\"",
-    "start": "npm run develop",
+    "start": "npm run dev",
     "serve": "gatsby serve",
     "clean": "gatsby clean"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/parlii/devfolio"
+    "url": "https://github.com/parlii/portfolio"
   },
   "bugs": {
-    "url": "https://github.com/parlii/devfolio/issues"
+    "url": "https://github.com/parlii/portfolio/issues"
   },
   "overrides": {
     "react-server-dom-webpack@0.0.0-experimental-c8b778b7f-20220825": {
       "react": "^18.0.0"
     }
+  },
+  "homepage": "https://divesh.dev",
+  "engines": {
+    "node": "22.x"
   }
 }

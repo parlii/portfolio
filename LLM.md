@@ -1,44 +1,8 @@
-# Portfolio Website - Project Overview
+# Project notes for AI assistants
 
-## Project Summary
-This is a personal portfolio website for Divesh Rizal built with GatsbyJS and TailwindCSS. It's based on the "Devfolio" template, which provides a modern and production-ready personal portfolio with blog functionality.
+Personal portfolio and blog for Divesh Rizal, live at https://divesh.dev. See `README.md` for commands, content locations and deployment.
 
-## Site Structure
-- **Homepage**: Displays sections for About, Blog posts, Projects, Experience, Skills, and GitHub contributions
-- **Blog**: Collection of markdown-based articles
-- **Resume**: PDF available at `/static/Divesh_Rizal_Resume.pdf`
-
-## Key Components
-- **About**: Brief personal introduction
-- **Projects**: Showcases personal projects including:
-  - Bitly AI Chatbot: LLM-based chatbot with function calling
-  - Reverse Lookup: Tool to reverse lookup words from descriptions
-  - Bitly Card: Short link card generator with themes
-  - Play Trivia: GPT4-based trivia game
-- **Experience**: Work history including:
-  - Bitly: Senior Software Engineer (Dec 2021 - Present)
-  - Pegasystems: Systems Architect (Jul 2017 - Dec 2021)
-- **Skills**: Technical skills in:
-  - Languages & Frameworks: Golang, Python, JavaScript/TypeScript, NextJS, Node.js
-  - Databases: PostgreSQL, MySQL, Google Bigtable, Redis
-  - Other: Docker, GCP, AWS, CI/CD, Microservices, API design, Agile/Scrum
-- **GitHub Contributions Calendar**: Visual display of GitHub activity
-
-## Technical Details
-- **Framework**: GatsbyJS (React-based static site generator)
-- **Styling**: TailwindCSS
-- **Content Management**: Combination of:
-  - Configuration in `gatsby-config.js` for personal info and site sections
-  - Markdown files in `content/blog` for blog posts
-- **Deployment**: Configured for Vercel deployment (vercel.json present)
-
-## Development Commands
-- `npm run dev` - Start development server
-- `npm run build` - Build production version
-- `npm run format` - Format code with Prettier
-
-## Repository Structure
-- `src/` - React components and page templates
-- `content/` - Markdown blog posts
-- `static/` - Static assets like resume and images
-- `gatsby-*.js` - Gatsby configuration files
+- Gatsby 5 with React 18 and Tailwind CSS 1.x, so newer Tailwind classes are not available.
+- Page content comes from `siteMetadata` in `gatsby-config.js`. New metadata fields also need adding to the page query in `src/pages/index.jsx`.
+- Keep the experience and skills sections in sync with `static/Divesh_Rizal_Resume.pdf`.
+- `src/pages/` holds the home, blog index and 404 pages; `src/templates/blog-post.jsx` renders posts.
