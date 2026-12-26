@@ -12,7 +12,7 @@ module.exports = {
         name: 'Nepali English Interpreter',
         description:
           'An AI based interpreter that translates between Nepali and English',
-        link: 'https://interpreter-app-snowy.vercel.app/',
+        link: 'https://live.rjinterpreting.com/',
       },
       {
         name: 'Bitly AI Chatbot',
