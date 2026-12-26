@@ -31,11 +31,6 @@ module.exports = {
           'A beautiful short link card generator with multiple themes',
         link: 'https://bitly-card2.vercel.app/',
       },
-      {
-        name: 'Play Trivia',
-        description: 'GPT4 based trivia game on any topic!',
-        link: 'https://play-trivia.vercel.app/',
-      },
     ],
     customGPTs: {
       created: [
