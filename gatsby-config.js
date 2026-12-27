@@ -9,6 +9,12 @@ module.exports = {
     about: `Senior Software Engineer with 9+ years of experience shipping production systems, now focused on applied AI. Strong in systems design, AWS/GCP, Kubernetes and mentoring.`,
     projects: [
       {
+        name: "Parlii's Marketplace",
+        description:
+          'Claude Code plugins for personal productivity: Reflect coaches you on how you work, and Run Experiment tests ideas before you build them',
+        link: 'https://github.com/parlii/marketplace',
+      },
+      {
         name: 'Nepali English Interpreter',
         description:
           'An AI based interpreter that translates between Nepali and English',
